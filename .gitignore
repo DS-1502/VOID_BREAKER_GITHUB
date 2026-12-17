@@ -1,0 +1,22 @@
+# Python environments and caches
+.venv/
+**/.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Local game data and private RFID configuration
+desktop_game/data/*.sqlite3
+desktop_game/game/private_config.py
+
+# Local secrets and OS files
+.env
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+dist/
+*.spec
+
+desktop_game/game/private_config.py
